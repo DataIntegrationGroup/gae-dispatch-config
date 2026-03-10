@@ -1,0 +1,39 @@
+dispatch:
+  - url: gwl.newmexicowaterdata.org/*
+    service: groundwater-map-app
+  - url: groundwaterlevels.newmexicowaterdata.org/*
+    service: groundwater-map-app
+  - url: nmgwl.newmexicowaterdata.org/*
+    service: groundwater-map-app
+  - url: nmgroundwaterlevels.newmexicowaterdata.org/*
+    service: groundwater-map-app
+  - url: weaver.newmexicowaterdata.org/*
+    service: weaver
+  - url: weaverb.newmexicowaterdata.org/*
+    service: weaverb
+  - url: pvacddashboard.newmexicowaterdata.org/*
+    service: weaver
+  - url: ocotillo-api.newmexicowaterdata.org/admin
+    service: ocotillo-admin
+  - url: ocotillo-api.newmexicowaterdata.org/admin/*
+    service: ocotillo-admin
+  - url: ocotillo-api.newmexicowaterdata.org/ogcapi
+    service: ocotillo-pygeoapi
+  - url: ocotillo-api.newmexicowaterdata.org/ogcapi/*
+    service: ocotillo-pygeoapi
+  - url: ocotillo-api.newmexicowaterdata.org/*
+    service: ocotillo-api
+  - url: ocotillo-api-staging.newmexicowaterdata.org/admin
+    service: ocotillo-admin-staging
+  - url: ocotillo-api-staging.newmexicowaterdata.org/admin/*
+    service: ocotillo-admin-staging
+  - url: ocotillo-api-staging.newmexicowaterdata.org/ogcapi
+    service: ocotillo-pygeoapi-staging
+  - url: ocotillo-api-staging.newmexicowaterdata.org/ogcapi/*
+    service: ocotillo-pygeoapi-staging
+  - url: ocotillo-api-staging.newmexicowaterdata.org/*
+    service: ocotillo-api-staging
+  - url: ocotillo.newmexicowaterdata.org/*
+    service: ocotillo
+  - url: ocotillo-staging.newmexicowaterdata.org/*
+    service: ocotillo-staging
